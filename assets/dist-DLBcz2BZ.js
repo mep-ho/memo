@@ -1,0 +1,1 @@
+export{g as javascript}from"./NoteView-DYwSgQkX.js";
